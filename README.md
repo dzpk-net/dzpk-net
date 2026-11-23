@@ -7,18 +7,18 @@
 <!-- weekly:start -->
 ## 本周精选
 
-> 11 月 9 日 – 11 月 16 日 · 本周更新 237 篇 · [完整周报](https://github.com/dzpk-net/weekly)
+> 11 月 16 日 – 11 月 23 日 · 本周更新 271 篇 · [完整周报](https://github.com/dzpk-net/weekly)
 
-- **[Sridhar Sangannagari夺得BetMGM Hybrid冠军](https://dzpk.net/posts/78345)** · [赛事战报](https://dzpk.net/tag/%E8%B5%9B%E4%BA%8B%E6%88%98%E6%8A%A5)
-- **[Triton One 主赛事决赛桌上，Aleksei Istomin 和 Thore Boede…](https://dzpk.net/posts/78434)** · [德州扑克](https://dzpk.net/tag/%E5%BE%B7%E5%B7%9E%E6%89%91%E5%85%8B)
-- **[淡水鱼 × CSOP 携手共创智力运动新征程](https://dzpk.net/posts/78370)** · [业内动态](https://dzpk.net/tag/%E4%B8%9A%E5%86%85%E5%8A%A8%E6%80%81)
-- **[荷兰选手 Raoul Kanme 击败 Mohamed El-Wely 获得 Triton ON…](https://dzpk.net/posts/78444)** · [扑克新闻](https://dzpk.net/tag/%E6%89%91%E5%85%8B%E6%96%B0%E9%97%BB)
-- **[Umut Ozturk 赢得第三个 MSPT 主赛冠军](https://dzpk.net/posts/78244)** · [扑克赛事](https://dzpk.net/tag/%E6%89%91%E5%85%8B%E8%B5%9B%E4%BA%8B)
-- **[朱双红夺冠 Red Dragon Plus 冠军赛](https://dzpk.net/posts/78088)** · [红龙杯](https://dzpk.net/tag/%E7%BA%A2%E9%BE%99%E6%9D%AF)
-- **[上周精选 · 11/2-11/8本周共发布 104 篇 · 53 篇赛事战报 / 38 篇业内动…](https://dzpk.net/posts/78322)** · [扑克策略](https://dzpk.net/tag/%E6%89%91%E5%85%8B%E7%AD%96%E7%95%A5)
-- **[第五届华冠杯益阳站即将开赛](https://dzpk.net/posts/78363)** · [华冠杯](https://dzpk.net/tag/%E5%8D%8E%E5%86%A0%E6%9D%AF)
+- **[新西兰选手Vincent Huang夺得2026APT冠军赛超级豪客冠军赛冠军](https://dzpk.net/posts/79085)** · [赛事战报](https://dzpk.net/tag/%E8%B5%9B%E4%BA%8B%E6%88%98%E6%8A%A5)
+- **[在北塞浦路斯的Triton超高风险系列赛中，一场令人激动的盲牌对决发生在6万美元无限德州扑克的石…](https://dzpk.net/posts/79058)** · [德州扑克](https://dzpk.net/tag/%E5%BE%B7%E5%B7%9E%E6%89%91%E5%85%8B)
+- **[DBPT 城市智力竞技 S6 葫芦岛站交通住宿全指南](https://dzpk.net/posts/79071)** · [业内动态](https://dzpk.net/tag/%E4%B8%9A%E5%86%85%E5%8A%A8%E6%80%81)
+- **[Triton 北塞浦路斯站：Jonathan Jaffe 夺冠](https://dzpk.net/posts/78793)** · [扑克新闻](https://dzpk.net/tag/%E6%89%91%E5%85%8B%E6%96%B0%E9%97%BB)
+- **[Triton 赛事向传奇牌手 Jean-Noel Thorel 颁发终身成就奖](https://dzpk.net/posts/79006)** · [玩家动态](https://dzpk.net/tag/%E7%8E%A9%E5%AE%B6%E5%8A%A8%E6%80%81)
+- **[华冠杯益阳站：主赛半决赛即将登场](https://dzpk.net/posts/79069)** · [华冠杯](https://dzpk.net/tag/%E5%8D%8E%E5%86%A0%E6%9D%AF)
+- **[Hendon Mob 冠军赛伦敦站即将开幕](https://dzpk.net/posts/78804)** · [扑克赛事](https://dzpk.net/tag/%E6%89%91%E5%85%8B%E8%B5%9B%E4%BA%8B)
+- **[现场扑克中12种常见的钻规则空子行为](https://dzpk.net/posts/78780)** · [扑克策略](https://dzpk.net/tag/%E6%89%91%E5%85%8B%E7%AD%96%E7%95%A5)
 
-按主题看全部 10 个栏目：[2026-W46 周报](https://github.com/dzpk-net/weekly)
+按主题看全部 11 个栏目：[2026-W47 周报](https://github.com/dzpk-net/weekly)
 <!-- weekly:end -->
 
 ## 怎么读
