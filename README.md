@@ -7,18 +7,18 @@
 <!-- weekly:start -->
 ## 本周精选
 
-> 11 月 16 日 – 11 月 23 日 · 本周更新 271 篇 · [完整周报](https://github.com/dzpk-net/weekly)
+> 11 月 23 日 – 11 月 30 日 · 本周更新 306 篇 · [完整周报](https://github.com/dzpk-net/weekly)
 
-- **[新西兰选手Vincent Huang夺得2026APT冠军赛超级豪客冠军赛冠军](https://dzpk.net/posts/79085)** · [赛事战报](https://dzpk.net/tag/%E8%B5%9B%E4%BA%8B%E6%88%98%E6%8A%A5)
-- **[在北塞浦路斯的Triton超高风险系列赛中，一场令人激动的盲牌对决发生在6万美元无限德州扑克的石…](https://dzpk.net/posts/79058)** · [德州扑克](https://dzpk.net/tag/%E5%BE%B7%E5%B7%9E%E6%89%91%E5%85%8B)
-- **[DBPT 城市智力竞技 S6 葫芦岛站交通住宿全指南](https://dzpk.net/posts/79071)** · [业内动态](https://dzpk.net/tag/%E4%B8%9A%E5%86%85%E5%8A%A8%E6%80%81)
-- **[Triton 北塞浦路斯站：Jonathan Jaffe 夺冠](https://dzpk.net/posts/78793)** · [扑克新闻](https://dzpk.net/tag/%E6%89%91%E5%85%8B%E6%96%B0%E9%97%BB)
-- **[Triton 赛事向传奇牌手 Jean-Noel Thorel 颁发终身成就奖](https://dzpk.net/posts/79006)** · [玩家动态](https://dzpk.net/tag/%E7%8E%A9%E5%AE%B6%E5%8A%A8%E6%80%81)
-- **[华冠杯益阳站：主赛半决赛即将登场](https://dzpk.net/posts/79069)** · [华冠杯](https://dzpk.net/tag/%E5%8D%8E%E5%86%A0%E6%9D%AF)
-- **[Hendon Mob 冠军赛伦敦站即将开幕](https://dzpk.net/posts/78804)** · [扑克赛事](https://dzpk.net/tag/%E6%89%91%E5%85%8B%E8%B5%9B%E4%BA%8B)
-- **[现场扑克中12种常见的钻规则空子行为](https://dzpk.net/posts/78780)** · [扑克策略](https://dzpk.net/tag/%E6%89%91%E5%85%8B%E7%AD%96%E7%95%A5)
+- **[Triton 北塞浦路斯站：王阳逆袭排第二](https://dzpk.net/posts/79632)** · [赛事战报](https://dzpk.net/tag/%E8%B5%9B%E4%BA%8B%E6%88%98%E6%8A%A5)
+- **[德州扑克室加强安保措施近期，德州休斯顿地区的多家扑克室遭遇了抢劫事件](https://dzpk.net/posts/79341)** · [德州扑克](https://dzpk.net/tag/%E5%BE%B7%E5%B7%9E%E6%89%91%E5%85%8B)
+- **[WPT Global 推出冬季奇迹活动，送出最高 500 万美元奖励](https://dzpk.net/posts/79378)** · [业内动态](https://dzpk.net/tag/%E4%B8%9A%E5%86%85%E5%8A%A8%E6%80%81)
+- **[DBPT S6 赛季主赛共402人次参赛39人晋级](https://dzpk.net/posts/79680)** · [扑克新闻](https://dzpk.net/tag/%E6%89%91%E5%85%8B%E6%96%B0%E9%97%BB)
+- **[APT 冠军赛 2026 创纪录：28,218 名选手，3.255 亿美元奖金](https://dzpk.net/posts/79694)** · [扑克](https://dzpk.net/tag/%E6%89%91%E5%85%8B)
+- **[LAPT 6亿韩元总保底引爆年末扑克热潮全新扑克赛事品牌 Les A Poker Tour（LA…](https://dzpk.net/posts/79575)** · [扑克赛事](https://dzpk.net/tag/%E6%89%91%E5%85%8B%E8%B5%9B%E4%BA%8B)
+- **[菲尔 ｜ 赫尔穆斯的家游戏第2季第6集菲尔·赫尔穆斯的家游戏第2季第6集已经播出，包括查理·胡克…](https://dzpk.net/posts/79414)** · [玩家动态](https://dzpk.net/tag/%E7%8E%A9%E5%AE%B6%E5%8A%A8%E6%80%81)
+- **[KPC Poker 2027 年 1 月济州岛站赛程发布](https://dzpk.net/posts/79366)** · [济州岛](https://dzpk.net/tag/%E6%B5%8E%E5%B7%9E%E5%B2%9B)
 
-按主题看全部 11 个栏目：[2026-W47 周报](https://github.com/dzpk-net/weekly)
+按主题看全部 13 个栏目：[2026-W48 周报](https://github.com/dzpk-net/weekly)
 <!-- weekly:end -->
 
 ## 怎么读
