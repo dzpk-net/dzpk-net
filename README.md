@@ -7,18 +7,18 @@
 <!-- weekly:start -->
 ## 本周精选
 
-> 11 月 23 日 – 11 月 30 日 · 本周更新 306 篇 · [完整周报](https://github.com/dzpk-net/weekly)
+> 11 月 30 日 – 12 月 7 日 · 本周更新 192 篇 · [完整周报](https://github.com/dzpk-net/weekly)
 
-- **[Triton 北塞浦路斯站：王阳逆袭排第二](https://dzpk.net/posts/79632)** · [赛事战报](https://dzpk.net/tag/%E8%B5%9B%E4%BA%8B%E6%88%98%E6%8A%A5)
-- **[德州扑克室加强安保措施近期，德州休斯顿地区的多家扑克室遭遇了抢劫事件](https://dzpk.net/posts/79341)** · [德州扑克](https://dzpk.net/tag/%E5%BE%B7%E5%B7%9E%E6%89%91%E5%85%8B)
-- **[WPT Global 推出冬季奇迹活动，送出最高 500 万美元奖励](https://dzpk.net/posts/79378)** · [业内动态](https://dzpk.net/tag/%E4%B8%9A%E5%86%85%E5%8A%A8%E6%80%81)
-- **[DBPT S6 赛季主赛共402人次参赛39人晋级](https://dzpk.net/posts/79680)** · [扑克新闻](https://dzpk.net/tag/%E6%89%91%E5%85%8B%E6%96%B0%E9%97%BB)
-- **[APT 冠军赛 2026 创纪录：28,218 名选手，3.255 亿美元奖金](https://dzpk.net/posts/79694)** · [扑克](https://dzpk.net/tag/%E6%89%91%E5%85%8B)
-- **[LAPT 6亿韩元总保底引爆年末扑克热潮全新扑克赛事品牌 Les A Poker Tour（LA…](https://dzpk.net/posts/79575)** · [扑克赛事](https://dzpk.net/tag/%E6%89%91%E5%85%8B%E8%B5%9B%E4%BA%8B)
-- **[菲尔 ｜ 赫尔穆斯的家游戏第2季第6集菲尔·赫尔穆斯的家游戏第2季第6集已经播出，包括查理·胡克…](https://dzpk.net/posts/79414)** · [玩家动态](https://dzpk.net/tag/%E7%8E%A9%E5%AE%B6%E5%8A%A8%E6%80%81)
-- **[KPC Poker 2027 年 1 月济州岛站赛程发布](https://dzpk.net/posts/79366)** · [济州岛](https://dzpk.net/tag/%E6%B5%8E%E5%B7%9E%E5%B2%9B)
+- **[马丁 ｜ 卡布赫尔被拒绝参加WSOP 25万美元职业选手邀请赛](https://dzpk.net/posts/80255)** · [赛事战报](https://dzpk.net/tag/%E8%B5%9B%E4%BA%8B%E6%88%98%E6%8A%A5)
+- **[WPT 世界冠军赛：冠军将获得10万美元钻石链](https://dzpk.net/posts/80249)** · [业内动态](https://dzpk.net/tag/%E4%B8%9A%E5%86%85%E5%8A%A8%E6%80%81)
+- **[WPT Prime 冠军赛吸引人气，会突破 1 万名选手吗？](https://dzpk.net/posts/80245)** · [扑克新闻](https://dzpk.net/tag/%E6%89%91%E5%85%8B%E6%96%B0%E9%97%BB)
+- **[过去10年线下赛事的统治者：斯蒂芬 ｜ 奇德威克过去10年，斯蒂芬·奇德威克是线下赛事的统治者，…](https://dzpk.net/posts/80195)** · [玩家动态](https://dzpk.net/tag/%E7%8E%A9%E5%AE%B6%E5%8A%A8%E6%80%81)
+- **[WSOP Paradise、WPT World Championship 和 EPT Pragu…](https://dzpk.net/posts/80097)** · [扑克赛事](https://dzpk.net/tag/%E6%89%91%E5%85%8B%E8%B5%9B%E4%BA%8B)
+- **[2027 APT 济州经典赛前瞻：新赛季，新赛事！](https://dzpk.net/posts/80246)** · [济州岛](https://dzpk.net/tag/%E6%B5%8E%E5%B7%9E%E5%B2%9B)
+- **[GGPoker 计划 2027 年初通过本地合作伙伴重返新西兰](https://dzpk.net/posts/79831)** · [在线扑克](https://dzpk.net/tag/%E5%9C%A8%E7%BA%BF%E6%89%91%E5%85%8B)
+- **[Tony Hinchcliffe 上次对阵 E-Tay 时就已经打出了四条，現在他又要再次对阵同…](https://dzpk.net/posts/79757)** · [德州扑克](https://dzpk.net/tag/%E5%BE%B7%E5%B7%9E%E6%89%91%E5%85%8B)
 
-按主题看全部 13 个栏目：[2026-W48 周报](https://github.com/dzpk-net/weekly)
+按主题看全部 11 个栏目：[2026-W49 周报](https://github.com/dzpk-net/weekly)
 <!-- weekly:end -->
 
 ## 怎么读
